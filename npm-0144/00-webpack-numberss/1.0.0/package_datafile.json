@@ -1,0 +1,83 @@
+{
+    "name": "00-webpack-numberss",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "start": "http-server dist"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@babel/core": "^7.21.3",
+        "@babel/preset-env": "^7.20.2",
+        "@types/lodash": "^4.14.192",
+        "autoprefixer": "^10.4.14",
+        "babel-loader": "^9.1.2",
+        "css-loader": "^6.7.3",
+        "css-minimizer-webpack-plugin": "^4.2.2",
+        "csv-loader": "^3.0.5",
+        "eslint": "^8.37.0",
+        "eslint-config-airbnb-base": "^15.0.0",
+        "eslint-plugin-import": "^2.27.5",
+        "eslint-webpack-plugin": "^4.0.0",
+        "exports-loader": "^4.0.0",
+        "html-webpack-plugin": "^5.5.0",
+        "http-server": "^14.1.1",
+        "husky": "^8.0.3",
+        "imports-loader": "^4.0.1",
+        "json5": "^2.2.3",
+        "less": "^4.1.3",
+        "less-loader": "^11.1.0",
+        "lodash": "^4.17.21",
+        "mini-css-extract-plugin": "^2.7.5",
+        "postcss-loader": "^7.1.0",
+        "postcss-nested": "^6.0.1",
+        "style-loader": "^3.3.2",
+        "terser-webpack-plugin": "^5.3.7",
+        "toml": "^3.0.0",
+        "ts-loader": "^9.4.2",
+        "typescript": "^5.0.3",
+        "webpack": "^5.76.3",
+        "webpack-bundle-analyzer": "^4.8.0",
+        "webpack-cli": "^5.0.1",
+        "webpack-dev-server": "^4.13.1",
+        "workbox-webpack-plugin": "^6.5.4",
+        "xml-loader": "^1.2.1",
+        "yaml": "^2.2.1"
+    },
+    "_id": "00-webpack-numberss@1.0.0",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "7.20.6",
+    "dist": {
+        "integrity": "sha512-zEHB4VJ7y42VNMRo9ur5s8zwnrJE/I5KD7imHrL8adD9km8xxf5qe+UicjQ5OqxBsWEg3DRvitZxRrHWAeUP8A==",
+        "shasum": "087bcf2090ab245fa03749157a2c805dc26b71d2",
+        "tarball": "https://registry.npmjs.org/00-webpack-numberss/-/00-webpack-numberss-1.0.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 4444,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDDtdd8ToT6Q7XjQsyoWtgsRF7oig0dfhSarkBfKYx0oAiBQvqyUFEWSaEOUrDCP4q+CSwiV8uJDmoEYgH9Fkh8otQ=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkK+IYACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmp7mQ/+LMvpRZUa8SRFTvzvBarkx/81lK+BOhj+3Z4IDqT3HL3DkPuY\r\n/IFyG0TT/Qsku1aJ4oTMr9LrfD5nsLHsLkpw1S3SG7o9MN8vQyuGOUFGfKAW\r\nqZvL4tLhNdtvQN2bnuKCulR93LVf5kUVl8JDbDmGyV309f9bsvpaRlxmrSAV\r\nhCSjJ60K8G+AVr3wcb9A6Bees2Lof6W/ikBJySdPfKpIusdHEBn1IROR1ywb\r\nxxoel+iLuBHL8LMjffdOwUMpG4SWTLC2QVAqke4KNvceruD9irzw70k/gr/c\r\n/xvV27Wikb5MbdyI0nqJNqkgdjHiEMl9dGmyM5G/AcG6WH8neNeLuwqH6/B9\r\nDaxlGaHUWWoEWA8rvJlTBAzRDtQs2mBy+VDGC34hq/S4CW6wIPUDOXpzbsSx\r\nrA91/0jp+diwgdwvtRKivlDnvZspXcYRw9X4gMHmt9SAfJBKeOYAACPYIVed\r\nBz/s9G3oqvDM+BVuLC4+ia8z8E1sbn7qmiIBvwx266W+d+hl0BlhLKp70btT\r\nImro9hQ1+TznBFbd3TsweUj4jrS5mTglkcZAI2nGbjPqDRyrT/JBmFket59Y\r\nbSwPKMNIOGF2y34je9o55p0rG6hZR1iTY9vB/XiEszCOrYaKmihEAJFAZTjC\r\nsEIwBdT8LssrtkAVEbsHYGVXHdKZ7j8O64A=\r\n=6MZX\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "a18357690731",
+        "email": "1546310760@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "a18357690731",
+            "email": "1546310760@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00-webpack-numberss_1.0.0_1680597528827_0.9148792449672034"
+    },
+    "_hasShrinkwrap": false
+}

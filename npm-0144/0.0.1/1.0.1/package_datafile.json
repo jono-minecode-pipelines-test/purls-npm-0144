@@ -1,0 +1,42 @@
+{
+    "name": "0.0.1",
+    "version": "1.0.1",
+    "description": "This module is belong to tanawat khwanrod",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "tanawat khwanrod"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.13.3"
+    },
+    "_id": "0.0.1@1.0.1",
+    "_shasum": "d74d77fbad42b7c7aacb6094f694c8db25a3df5d",
+    "_from": ".",
+    "_npmVersion": "2.14.3",
+    "_nodeVersion": "4.1.0",
+    "_npmUser": {
+        "name": "hall",
+        "email": "tanawat025tot@gmail.com"
+    },
+    "dist": {
+        "shasum": "d74d77fbad42b7c7aacb6094f694c8db25a3df5d",
+        "tarball": "https://registry.npmjs.org/0.0.1/-/0.0.1-1.0.1.tgz",
+        "integrity": "sha512-JFo/aW+XMmEG2MX2Yt8czayyYsvm1jwtWJatNH6gJDdA/RVR3T94W4p8/nbRKemt2OXmM3evDP0pwO3mHYarqQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEnPEUg2MIdMfSMcgV5RCAB1W+3Efg3pfxRBFczIN8+bAiAGl5fFZEEAFPbEazIH2EYD+tYA5uVqBvqjAqZ5iu9sWw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "hall",
+            "email": "tanawat025tot@gmail.com"
+        }
+    ]
+}
